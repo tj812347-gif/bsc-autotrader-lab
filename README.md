@@ -1,21 +1,26 @@
 # BSC AutoTrader Lab
 
-A static, front-end dashboard prototype for a BNB Smart Chain trading research project.
+A browser-based paper-trading dashboard for monitoring BNB, CAKE and ETH market pairs.
 
 ## Current capabilities
-- Responsive dark dashboard
-- Paper balance display and local demo controls
-- Risk configuration fields and watchlist presentation
-- Clear simulation-only and non-live status disclosures
+- Public 1-minute candle data from Binance REST API (refreshes every 30 seconds).
+- EMA 9 / EMA 21 crossover paper strategy.
+- Virtual starting balance: 100 USDT.
+- Risk per trade capped at 2%; stop loss capped at 10%.
+- Daily realized-loss guard capped at 5 USDT.
+- Configurable take-profit and maximum position size.
+- Local browser trade log and state persistence.
 
-## Not implemented
-- No live price feed
-- No trading strategy or automated execution worker
-- No wallet connection or transaction signing
-- No persistent database or 24/7 background process
-- No real-money trading
+## Important limitations
+- PAPER TRADING ONLY. No wallet connection, private key handling, transaction signing, or real orders.
+- The strategy loop runs only while the dashboard remains open in a browser tab with network access.
+- GitHub Pages is static hosting. It does not provide a persistent background worker or 24/7 scheduler.
+- Browser localStorage is device/browser-specific and is not a cloud database.
+- Public market API availability, rate limits, and regional connectivity may vary. If the feed fails, the bot does not open new positions.
+- Fees, slippage, latency, and liquidity impact are not modeled. Paper results are not proof of future profitability.
 
-Never put a wallet seed phrase or private key in this repository or in browser code.
+## Deploy
+GitHub Pages: repository Settings, Pages, Deploy from a branch, main, /(root).
 
-## GitHub Pages
-In the repository, open **Settings → Pages**, choose **Deploy from a branch**, select **main** and **/(root)**, then Save. GitHub will display the published URL in the Pages section once deployment finishes.
+## Safety
+Never enter a wallet seed phrase or private key into this project. Do not use this browser-only prototype for live trading.
