@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080d18"><title>BSC AutoTrader Lab</title>
+<style>
+:root{color-scheme:dark;--bg:#080d18;--panel:#101a2b;--line:#22314a;--muted:#8fa1bb;--text:#edf4ff;--cyan:#57d7e8;--green:#45d49a;--red:#ff6e79}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 0%,#142743 0,transparent 34%),var(--bg);color:var(--text);font:15px/1.5 Inter,system-ui,Arial,sans-serif}
+main{max-width:1180px;margin:auto;padding:28px 20px 60px}.top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}.brand{display:flex;gap:12px;align-items:center}.logo{width:44px;height:44px;border-radius:13px;background:linear-gradient(135deg,#2dd4bf,#2563eb);display:grid;place-items:center;font-weight:900;color:#06111c}.muted,.sub{color:var(--muted)}h1{font-size:21px;margin:0}h2{font-size:16px;margin:0 0 16px}.pill{border:1px solid #755d29;background:#2b2415;color:#f4c96c;border-radius:30px;padding:6px 11px;font-size:12px;font-weight:700}.notice{margin:22px 0;padding:14px 16px;border:1px solid #69542c;background:#241f16;border-radius:12px;color:#f3d69a}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.panel,.metric{background:linear-gradient(160deg,#121e31,#0d1625);border:1px solid var(--line);border-radius:16px;padding:18px}.metric small{color:var(--muted)}.metric strong{display:block;font-size:25px;margin-top:8px}.section{margin-top:18px}.cols{display:grid;grid-template-columns:1.2fr .8fr;gap:14px}.row{display:flex;justify-content:space-between;gap:12px;align-items:center}.tag{font-size:11px;color:#9fb4d1;border:1px solid var(--line);padding:4px 8px;border-radius:20px}.pair{padding:13px 0;border-bottom:1px solid var(--line)}.pair:last-child{border:0}.price{font-weight:700}.controls{display:flex;gap:9px;flex-wrap:wrap}button{border:1px solid var(--line);border-radius:10px;padding:10px 15px;background:#17263d;color:var(--text);font-weight:700;cursor:pointer}button.primary{background:#087e83;border-color:#149da1}button.danger{background:#3a1c28;border-color:#743342}.settings{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field label{display:block;color:var(--muted);font-size:12px;margin-bottom:6px}.field input{width:100%;background:#091322;color:white;border:1px solid var(--line);border-radius:9px;padding:10px}.log{width:100%;border-collapse:collapse;font-size:13px}.log th,.log td{text-align:left;padding:10px 7px;border-bottom:1px solid var(--line)}.log th{color:var(--muted);font-weight:600}.status{color:var(--cyan)}footer{margin-top:22px;color:var(--muted);font-size:12px}
+@media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}.cols{grid-template-columns:1fr}}@media(max-width:480px){main{padding:18px 12px}.grid{grid-template-columns:1fr 1fr}.metric strong{font-size:20px}.settings{grid-template-columns:1fr}}
+</style></head>
+<body><main>
+<header class="top"><div class="brand"><div class="logo">B</div><div><h1>BSC AutoTrader Lab</h1><div class="sub">Automated strategy research • BNB Smart Chain</div></div></div><span class="pill">PAPER MODE · NO LIVE ORDERS</span></header>
+<div class="notice"><b>Simulation environment only.</b> This dashboard is online, but no trading worker, wallet, live market feed, or transaction signer is connected. Displayed prices below are illustrative demo values—not live quotes. Do not send funds or share wallet recovery phrases.</div>
+<section class="grid">
+<div class="metric"><small>Paper balance</small><strong id="balance">$100.00</strong><span class="sub">USDT · virtual</span></div>
+<div class="metric"><small>Session P&amp;L</small><strong id="pnl">$0.00</strong><span class="sub">Simulation only</span></div>
+<div class="metric"><small>Stop loss</small><strong>10%</strong><span class="sub">Per position</span></div>
+<div class="metric"><small>Daily loss guard</small><strong>$5.00</strong><span class="sub">Maximum planned loss</span></div>
+</section>
+<section class="cols section">
+<div class="panel"><div class="row"><h2>Watchlist</h2><span class="tag">DEMO PRICES</span></div>
+<div class="pair row"><div><b>BNB / USDT</b><div class="sub">BNB Smart Chain</div></div><span class="price">$600.00</span></div>
+<div class="pair row"><div><b>CAKE / USDT</b><div class="sub">PancakeSwap ecosystem</div></div><span class="price">$2.50</span></div>
+<div class="pair row"><div><b>ETH / USDT</b><div class="sub">Reference pair</div></div><span class="price">$3,000.00</span></div>
+<div class="sub" style="margin-top:12px">Sample values for interface testing; no market data connection.</div></div>
+<div class="panel"><h2>Bot controls</h2><p class="status" id="botstatus">● Paused — worker not configured</p><div class="controls"><button class="primary" id="start">Start simulation</button><button class="danger" id="stop">Pause</button><button id="reset">Reset demo</button></div><p class="sub" style="font-size:12px;margin-top:14px">Starting simulation only changes this page's local demo state. It does not run in the background or execute trades.</p></div>
+</section>
+<section class="panel section"><h2>Risk configuration</h2><div class="settings">
+<div class="field"><label>Risk per trade (%)</label><input id="risk" type="number" min=".1" max="2" step=".1" value="2"></div>
+<div class="field"><label>Stop loss (%)</label><input value="10" disabled></div>
+<div class="field"><label>Daily loss limit (USDT)</label><input id="daily" type="number" min="1" max="5" step=".5" value="5"></div>
+<div class="field"><label>Max position size (USDT)</label><input id="position" type="number" min="5" max="100" value="20"></div>
+</div><p class="sub" style="font-size:12px;margin-bottom:0">Settings are illustrative and are not connected to an execution engine.</p></section>
+<section class="panel section"><div class="row"><h2>Trade activity</h2><span class="tag">LOCAL DEMO LOG</span></div><table class="log"><thead><tr><th>Time</th><th>Pair</th><th>Action</th><th>Result</th></tr></thead><tbody id="trades"><tr><td colspan="4" class="sub">No simulated trades yet.</td></tr></tbody></table></section>
+<footer>BSC AutoTrader Lab · Front-end preview deployed as a static site. 24/7 automation, persistent storage, live quotes, wallet connectivity and real trading are not configured.</footer>
+</main>
+<script>
+let balance=100,pnl=0,running=false,rows=[];const $=id=>document.getElementById(id);
+function render(){ $('balance').textContent='$'+balance.toFixed(2);$('pnl').textContent=(pnl<0?'-$':'$')+Math.abs(pnl).toFixed(2);$('botstatus').textContent=running?'● Simulation running in this browser tab':'● Paused — worker not configured';$('trades').innerHTML=rows.length?rows.map(x=>'<tr><td>'+x.t+'</td><td>'+x.p+'</td><td>'+x.a+'</td><td>'+x.r+'</td></tr>').join(''):'<tr><td colspan="4" class="sub">No simulated trades yet.</td></tr>'}
+$('start').onclick=()=>{running=true;render()};$('stop').onclick=()=>{running=false;render()};$('reset').onclick=()=>{running=false;balance=100;pnl=0;rows=[];render()};
+</script></body></html>
