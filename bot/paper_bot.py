@@ -6,12 +6,12 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 STATE_PATH = ROOT / "data" / "paper-state.json"
 PAIRS = {"BNBUSDT":"BNB", "CAKEUSDT":"CAKE", "ETHUSDT":"ETH"}
-START_BALANCE = 100.0
+START_BALANCE = 30.0
 STOP_LOSS = 0.10
 TAKE_PROFIT = 0.05
 RISK_PER_TRADE = 0.02
-MAX_POSITION = 20.0
-DAILY_LOSS_LIMIT = 5.0
+MAX_POSITION = 6.0
+DAILY_LOSS_LIMIT = 1.5
 
 def utcnow():
     return datetime.datetime.now(datetime.timezone.utc)
