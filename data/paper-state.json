@@ -1,6 +1,6 @@
 {
   "mode": "PAPER_ONLY",
-  "balance": 100,
+  "balance": 30,
   "realized_pnl": 0,
   "daily_pnl": 0,
   "day": "2026-12-18",
@@ -11,5 +11,13 @@
   "status": "WAITING_FOR_FIRST_SCHEDULED_RUN",
   "checks": 0,
   "strategy": "EMA9/EMA21 on closed 1m candles",
+  "risk_limits": {
+    "starting_capital_usdt": 30,
+    "max_position_usdt": 6,
+    "risk_per_trade_percent": 2,
+    "stop_loss_percent": 10,
+    "take_profit_percent": 5,
+    "daily_loss_limit_usdt": 1.5
+  },
   "disclaimer": "Simulated trading only. No wallet or live orders."
 }
