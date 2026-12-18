@@ -1,26 +1,31 @@
 # BSC AutoTrader Lab
 
-A browser-based paper-trading dashboard for monitoring BNB, CAKE and ETH market pairs.
+A browser dashboard plus a scheduled cloud paper-trading simulator for BNB, CAKE and ETH market pairs.
 
-## Current capabilities
-- Public 1-minute candle data from Binance REST API (refreshes every 30 seconds).
-- EMA 9 / EMA 21 crossover paper strategy.
+## Dashboard
+Open the GitHub Pages site to view the market monitor, local paper simulator, and cloud paper-engine status.
+
+## Scheduled cloud paper engine
+- GitHub Actions schedule: every 5 minutes (GitHub may delay or skip scheduled runs).
+- Public Binance 1-minute candle data.
+- EMA 9 / EMA 21 crossover strategy using closed candles.
 - Virtual starting balance: 100 USDT.
-- Risk per trade capped at 2%; stop loss capped at 10%.
-- Daily realized-loss guard capped at 5 USDT.
-- Configurable take-profit and maximum position size.
-- Local browser trade log and state persistence.
+- Stop loss: 10%; take profit: 5%.
+- Risk per trade: 2% of virtual balance; maximum position: 20 USDT.
+- Daily realized-loss guard: 5 USDT.
+- Persistent state: `data/paper-state.json`, committed to this repository.
+- Dashboard reads cloud state from the public raw GitHub file.
 
 ## Important limitations
 - PAPER TRADING ONLY. No wallet connection, private key handling, transaction signing, or real orders.
-- The strategy loop runs only while the dashboard remains open in a browser tab with network access.
-- GitHub Pages is static hosting. It does not provide a persistent background worker or 24/7 scheduler.
-- Browser localStorage is device/browser-specific and is not a cloud database.
-- Public market API availability, rate limits, and regional connectivity may vary. If the feed fails, the bot does not open new positions.
-- Fees, slippage, latency, and liquidity impact are not modeled. Paper results are not proof of future profitability.
+- GitHub Actions is a scheduled runner, not a guaranteed continuously running server. Runs may be delayed or skipped; this is not reliable 24/7 execution.
+- The browser-local simulator runs only while its page remains open. Cloud paper state is separate.
+- Fees, slippage, liquidity impact, and execution latency are not modeled.
+- Binance public API availability and regional connectivity may vary. If market data fails, the workflow reports an error and should not create a new position.
+- Paper results are not evidence of future profitability.
 
 ## Deploy
-GitHub Pages: repository Settings, Pages, Deploy from a branch, main, /(root).
+GitHub Pages: repository Settings → Pages → Deploy from a branch → main → /(root).
 
 ## Safety
-Never enter a wallet seed phrase or private key into this project. Do not use this browser-only prototype for live trading.
+Never enter a wallet seed phrase or private key into this project. Do not connect real funds to this prototype. Live trading requires a separately secured backend, independent security review, monitoring, and explicit owner approval.
