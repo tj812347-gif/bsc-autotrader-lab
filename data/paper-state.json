@@ -1,0 +1,15 @@
+{
+  "mode": "PAPER_ONLY",
+  "balance": 100,
+  "realized_pnl": 0,
+  "daily_pnl": 0,
+  "day": "2026-12-18",
+  "position": null,
+  "trades": [],
+  "last_check": null,
+  "last_error": null,
+  "status": "WAITING_FOR_FIRST_SCHEDULED_RUN",
+  "checks": 0,
+  "strategy": "EMA9/EMA21 on closed 1m candles",
+  "disclaimer": "Simulated trading only. No wallet or live orders."
+}
