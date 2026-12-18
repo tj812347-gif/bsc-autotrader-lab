@@ -29,3 +29,7 @@ GitHub Pages: repository Settings → Pages → Deploy from a branch → main �
 
 ## Safety
 Never enter a wallet seed phrase or private key into this project. Do not connect real funds to this prototype. Live trading requires a separately secured backend, independent security review, monitoring, and explicit owner approval.
+
+
+## Live trading status
+**LIVE TRADING IS DISABLED.** See [Live trading readiness](LIVE_TRADING_READINESS.md) and [the fail-closed example config](config/live-config.example.json). This repository is not a production live-trading bot. Never place a wallet seed phrase or private key in this repository, the dashboard, or this chat.
