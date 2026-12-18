@@ -9,10 +9,10 @@ Open the GitHub Pages site to view the market monitor, local paper simulator, an
 - GitHub Actions schedule: every 5 minutes (GitHub may delay or skip scheduled runs).
 - Public Binance 1-minute candle data.
 - EMA 9 / EMA 21 crossover strategy using closed candles.
-- Virtual starting balance: 100 USDT.
+- Virtual starting balance: 30 USDT.
 - Stop loss: 10%; take profit: 5%.
-- Risk per trade: 2% of virtual balance; maximum position: 20 USDT.
-- Daily realized-loss guard: 5 USDT.
+- Risk per trade: 2% of virtual balance; maximum position: 6 USDT.
+- Daily realized-loss guard: 1.50 USDT.
 - Persistent state: `data/paper-state.json`, committed to this repository.
 - Dashboard reads cloud state from the public raw GitHub file.
 
