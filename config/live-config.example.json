@@ -1,0 +1,20 @@
+{
+  "mode": "PAPER_ONLY",
+  "live_trading_enabled": false,
+  "chain": "BSC_MAINNET",
+  "chain_id": 56,
+  "quote_asset": "USDT",
+  "starting_capital_usdt": 100,
+  "max_position_usdt": 20,
+  "risk_per_trade_percent": 2,
+  "stop_loss_percent": 10,
+  "take_profit_percent": 5,
+  "daily_loss_limit_usdt": 5,
+  "max_open_positions": 1,
+  "require_manual_live_enable": true,
+  "require_emergency_stop": true,
+  "require_token_and_router_allowlist": true,
+  "private_key_storage": "EXTERNAL_SECRET_MANAGER_ONLY",
+  "rpc_url": "NOT_CONFIGURED",
+  "dex_router": "NOT_CONFIGURED"
+}
