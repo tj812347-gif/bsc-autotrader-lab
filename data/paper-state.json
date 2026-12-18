@@ -1,23 +1,23 @@
 {
-  "mode": "PAPER_ONLY",
   "balance": 30,
-  "realized_pnl": 0,
+  "checks": 1,
   "daily_pnl": 0,
   "day": "2026-12-18",
+  "disclaimer": "Simulated trading only. No wallet or live orders.",
+  "last_check": "2026-12-18T08:40:31.745212+00:00",
+  "last_error": "HTTP Error 451: ",
+  "mode": "PAPER_ONLY",
   "position": null,
-  "trades": [],
-  "last_check": null,
-  "last_error": null,
-  "status": "WAITING_FOR_FIRST_SCHEDULED_RUN",
-  "checks": 0,
-  "strategy": "EMA9/EMA21 on closed 1m candles",
+  "realized_pnl": 0,
   "risk_limits": {
-    "starting_capital_usdt": 30,
+    "daily_loss_limit_usdt": 1.5,
     "max_position_usdt": 6,
     "risk_per_trade_percent": 2,
+    "starting_capital_usdt": 30,
     "stop_loss_percent": 10,
-    "take_profit_percent": 5,
-    "daily_loss_limit_usdt": 1.5
+    "take_profit_percent": 5
   },
-  "disclaimer": "Simulated trading only. No wallet or live orders."
+  "status": "DATA_ERROR",
+  "strategy": "EMA9/EMA21 on closed 1m candles",
+  "trades": []
 }
