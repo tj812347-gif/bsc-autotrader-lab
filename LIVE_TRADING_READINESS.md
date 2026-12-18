@@ -12,7 +12,7 @@ GitHub Pages is static hosting. Browser JavaScript is not a safe place for a wal
 3. Key custody through a managed secret store or isolated signer. The key must never be exposed to the browser, logs, Git repository, dashboard, or ordinary environment dumps.
 4. BSC mainnet RPC with failover, chain-ID verification (56), nonce management, transaction simulation, gas limits, receipt confirmation, and reorg/error handling.
 5. A reviewed DEX integration with a fixed router allowlist, token allowlist, USDT contract verification, liquidity/depth checks, maximum price impact, slippage caps, and protection against honeypots/tax tokens/blacklisted transfers.
-6. Hard risk controls enforced server-side: max $20 position, max 2% account risk per trade, 10% stop, 5% take-profit, $5 daily realized-loss cap, one position maximum, cooldown after consecutive failures, and a kill switch. Stops are not guaranteed prices during gaps or low liquidity.
+6. Hard risk controls enforced server-side: max $6 position, max 2% account risk per trade, 10% stop, 5% take-profit, $1.50 daily realized-loss cap, one position maximum, cooldown after consecutive failures, and a kill switch. Stops are not guaranteed prices during gaps or low liquidity.
 7. Monitoring and alerts for every submitted/reverted transaction, balance changes, stale prices, RPC failures, and stop conditions.
 8. Independent code/security review and a sustained paper/testnet validation period before any mainnet transaction.
 
@@ -25,12 +25,12 @@ Live execution must remain off until all of these are completed and explicitly a
 - Transaction simulation and security tests pass, including malicious-token and liquidity edge cases.
 - User separately confirms the maximum amount at risk and explicitly authorizes enabling live orders.
 
-## Current parameters (proposed, not a promise of performance)
-- Initial capital ceiling: 100 USDT equivalent.
-- Max position: 20 USDT equivalent.
-- Risk budget: 2% of account equity per trade.
+## Current parameters (user-approved ceiling; proposed, not a promise of performance)
+- Initial capital ceiling: 30 USDT equivalent (hard maximum; never exceed).
+- Max position: 6 USDT equivalent.
+- Risk budget: 2% of account equity per trade (about $0.60 at $30 equity).
 - Stop loss: 10%; take profit: 5%.
-- Daily realized-loss cap: 5 USDT equivalent.
+- Daily realized-loss cap: 1.50 USDT equivalent.
 - Maximum concurrent positions: one.
 
 A stop-loss order on a DEX is not automatically guaranteed: it requires an online keeper/worker and a successful swap at an available price. Fees, gas, slippage, MEV, failed transactions, token restrictions, and liquidity shortages can cause losses beyond the intended threshold. These settings are risk limits, not investment recommendations or profit guarantees.
