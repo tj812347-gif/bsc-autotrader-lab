@@ -1,10 +1,10 @@
 {
   "balance": 30,
-  "checks": 14,
+  "checks": 15,
   "daily_pnl": 0,
   "day": "2026-12-18",
   "disclaimer": "Simulated trading only. No wallet or live orders.",
-  "last_check": "2026-12-18T17:26:18.115607+00:00",
+  "last_check": "2026-12-18T17:57:15.947342+00:00",
   "last_error": "HTTP Error 451: ",
   "mode": "PAPER_ONLY",
   "position": null,
