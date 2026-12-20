@@ -1,11 +1,40 @@
 {
   "balance": 30,
-  "checks": 83,
+  "checks": 84,
   "daily_pnl": 0.0,
   "day": "2026-12-20",
   "disclaimer": "Simulated trading only. No wallet or live orders.",
-  "last_check": "2026-12-20T09:02:06.924251+00:00",
-  "last_error": "HTTP Error 451: ",
+  "last_check": "2026-12-20T09:34:32.412035+00:00",
+  "last_error": null,
+  "market": {
+    "BNBUSDT": {
+      "candle_time": 1797759180000,
+      "fast": 450.7163394705998,
+      "pair": "BNB",
+      "previous_fast": 450.6704243382497,
+      "previous_slow": 450.9267446373984,
+      "price": 450.9,
+      "slow": 450.92260959646984
+    },
+    "CAKEUSDT": {
+      "candle_time": 1797759180000,
+      "fast": 1.4374018546195098,
+      "pair": "CAKE",
+      "previous_fast": 1.4377507708493382,
+      "previous_slow": 1.4379445995354958,
+      "price": 1.436,
+      "slow": 1.4377678177595417
+    },
+    "ETHUSDT": {
+      "candle_time": 1797759180000,
+      "fast": 1551.1216856582585,
+      "pair": "ETH",
+      "previous_fast": 1551.0054891051009,
+      "previous_slow": 1550.3526659524096,
+      "price": 1551.59,
+      "slow": 1550.463532341084
+    }
+  },
   "mode": "PAPER_ONLY",
   "position": null,
   "realized_pnl": 0,
@@ -17,7 +46,7 @@
     "stop_loss_percent": 10,
     "take_profit_percent": 5
   },
-  "status": "DATA_ERROR",
+  "status": "PAPER_AUTOMATION_ACTIVE",
   "strategy": "EMA9/EMA21 on closed 1m candles",
   "trades": []
 }
