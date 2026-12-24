@@ -1,38 +1,38 @@
 {
   "balance": 30,
-  "checks": 217,
+  "checks": 218,
   "daily_pnl": 0.0,
   "day": "2026-12-24",
   "disclaimer": "Simulated trading only. No wallet or live orders.",
-  "last_check": "2026-12-24T16:30:22.522782+00:00",
-  "last_error": "HTTP Error 451: ",
+  "last_check": "2026-12-24T17:15:20.789838+00:00",
+  "last_error": null,
   "market": {
     "BNBUSDT": {
-      "candle_time": 1797759180000,
-      "fast": 450.7163394705998,
+      "candle_time": 1798132440000,
+      "fast": 468.4335466288388,
       "pair": "BNB",
-      "previous_fast": 450.6704243382497,
-      "previous_slow": 450.9267446373984,
-      "price": 450.9,
-      "slow": 450.92260959646984
+      "previous_fast": 468.5155406035043,
+      "previous_slow": 468.6758681011216,
+      "price": 468.1,
+      "slow": 468.6201090350533
     },
     "CAKEUSDT": {
-      "candle_time": 1797759180000,
-      "fast": 1.4374018546195098,
+      "candle_time": 1798132440000,
+      "fast": 1.499225870838245,
       "pair": "CAKE",
-      "previous_fast": 1.4377507708493382,
-      "previous_slow": 1.4379445995354958,
-      "price": 1.436,
-      "slow": 1.4377678177595417
+      "previous_fast": 1.499280791122757,
+      "previous_slow": 1.4994868723700046,
+      "price": 1.499,
+      "slow": 1.4994255741428992
     },
     "ETHUSDT": {
-      "candle_time": 1797759180000,
-      "fast": 1551.1216856582585,
+      "candle_time": 1798132440000,
+      "fast": 1581.7451216208644,
       "pair": "ETH",
-      "previous_fast": 1551.0054891051009,
-      "previous_slow": 1550.3526659524096,
-      "price": 1551.59,
-      "slow": 1550.463532341084
+      "previous_fast": 1581.989414493438,
+      "previous_slow": 1581.9495912734887,
+      "price": 1580.75,
+      "slow": 1581.8114040759774
     }
   },
   "mode": "PAPER_ONLY",
@@ -46,7 +46,7 @@
     "stop_loss_percent": 10,
     "take_profit_percent": 5
   },
-  "status": "DATA_ERROR",
+  "status": "PAPER_AUTOMATION_ACTIVE",
   "strategy": "EMA9/EMA21 on closed 1m candles",
   "trades": []
 }
