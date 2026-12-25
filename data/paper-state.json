@@ -1,10 +1,10 @@
 {
   "balance": 30,
-  "checks": 240,
+  "checks": 241,
   "daily_pnl": 0.0,
   "day": "2026-12-25",
   "disclaimer": "Simulated trading only. No wallet or live orders.",
-  "last_check": "2026-12-25T09:55:42.840592+00:00",
+  "last_check": "2026-12-25T10:35:32.979449+00:00",
   "last_error": "HTTP Error 451: ",
   "market": {
     "BNBUSDT": {
