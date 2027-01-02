@@ -1,38 +1,38 @@
 {
   "balance": 30,
-  "checks": 496,
+  "checks": 497,
   "daily_pnl": 0.0,
   "day": "2027-01-02",
   "disclaimer": "Simulated trading only. No wallet or live orders.",
-  "last_check": "2027-01-02T03:52:45.599240+00:00",
-  "last_error": "HTTP Error 451: ",
+  "last_check": "2027-01-02T04:31:46.743337+00:00",
+  "last_error": null,
   "market": {
     "BNBUSDT": {
-      "candle_time": 1798132440000,
-      "fast": 468.4335466288388,
+      "candle_time": 1798864200000,
+      "fast": 448.4859297967558,
       "pair": "BNB",
-      "previous_fast": 468.5155406035043,
-      "previous_slow": 468.6758681011216,
-      "price": 468.1,
-      "slow": 468.6201090350533
+      "previous_fast": 448.48334070097417,
+      "previous_slow": 448.4005317209709,
+      "price": 448.5,
+      "slow": 448.4070187264078
     },
     "CAKEUSDT": {
-      "candle_time": 1798132440000,
-      "fast": 1.499225870838245,
+      "candle_time": 1798864200000,
+      "fast": 1.4233279216049746,
       "pair": "CAKE",
-      "previous_fast": 1.499280791122757,
-      "previous_slow": 1.4994868723700046,
-      "price": 1.499,
-      "slow": 1.4994255741428992
+      "previous_fast": 1.4234129968563167,
+      "previous_slow": 1.4228261285432269,
+      "price": 1.423,
+      "slow": 1.4228334164880176
     },
     "ETHUSDT": {
-      "candle_time": 1798132440000,
-      "fast": 1581.7451216208644,
+      "candle_time": 1798864200000,
+      "fast": 1539.8012702943606,
       "pair": "ETH",
-      "previous_fast": 1581.989414493438,
-      "previous_slow": 1581.9495912734887,
-      "price": 1580.75,
-      "slow": 1581.8114040759774
+      "previous_fast": 1539.9435840462636,
+      "previous_slow": 1540.2114934656274,
+      "price": 1539.24,
+      "slow": 1540.1138054714359
     }
   },
   "mode": "PAPER_ONLY",
@@ -46,7 +46,7 @@
     "stop_loss_percent": 10,
     "take_profit_percent": 5
   },
-  "status": "DATA_ERROR",
+  "status": "PAPER_AUTOMATION_ACTIVE",
   "strategy": "EMA9/EMA21 on closed 1m candles",
   "trades": []
 }
